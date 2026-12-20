@@ -1,4 +1,4 @@
-const VERSION = '2.0.5'
+const VERSION = '2.10.0'
 
 const CONFIG = {
   version: VERSION,
